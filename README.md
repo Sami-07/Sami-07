@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Shaikh Abdul Sami
 
-Full Stack Developer with expertise in modern web technologies and a passion for building scalable applications. Currently working as a Tech Lead at WiseIN.
+I specialize in building modern web applications with expertise in frontend, backend, DevOps, and cloud technologies. Passionate about creating scalable and efficient solutions.
 
 ## 🛠️ Tech Stack
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -46,29 +46,23 @@ Full Stack Developer with expertise in modern web technologies and a passion for
 ## 🚀 Featured Projects
 
 ### [HLS Video Processing System](https://mytube.abdulsami.dev)
-- Scalable video processing pipeline using Node.js and AWS
-- Microservices architecture with Docker and FFmpeg
-- AWS services integration (S3, SQS, ECS, DynamoDB)
+- Scalable video processing pipeline using Node.js and AWS. Microservices architecture with Docker and FFmpeg. AWS services integration (S3, SQS, ECS, DynamoDB)
 
 ### [AI-Powered Collaborative Code Editor](https://codecollab.abdulsami.dev)
-- Real-time collaborative coding with WebSockets and YJS
-- OpenAI-powered code assistant
-- Scalable code execution system with Judge0 and AWS
+- Real-time collaborative coding with WebSockets and YJS. OpenAI-powered code assistant. Scalable code execution system with Judge0 and AWS
 
 ### [AI-powered Website Builder with 1-Click Deployment](https://codestudioai.abdulsami.dev)
-- Created CodeStudio AI for AI-based website generation with live editing and preview.
-- Engineered scalable Node.js backend with AWS S3/ECS for 1-click deployments.
-- Enabled instant website updates using Claude 3.7 Sonnet via natural language prompts.
+- Created CodeStudio AI for AI-based website generation with live editing and preview. Engineered scalable Node.js backend with AWS S3/ECS for 1-click deployments. Enabled instant website updates using Claude 3.7 Sonnet via natural language prompts.
 
 ## 📈 GitHub Stats
 
 <div align="center">
   
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sami-07&show_icons=true&theme=dracula&count_private=true&hide_border=true)
+
 
 <p align="center" style="display: flex; gap: 6px; justify-content: center; align-items: center; height: 200px;">
   <img style="object-fit: contain;" width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=sami-07&theme=dracula&hide_border=true" alt="GitHub Streak" />
-  <img style="object-fit: contain;" width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sami-07&layout=compact&theme=dracula&hide_border=true&langs_count=8" alt="Top Languages" />
+
 </p>
 
 ### 🏆 GitHub Trophies
