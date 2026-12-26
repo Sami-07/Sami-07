@@ -14,19 +14,11 @@ I specialize in building modern web applications with expertise in frontend, bac
 - Created CodeStudio AI for AI-based website generation with live editing and preview. Engineered scalable Node.js backend with AWS S3/ECS for 1-click deployments. Enabled instant website updates using Claude 3.7 Sonnet via natural language prompts.
 
 ## 📈 GitHub Stats
-
 <div align="center">
-  
-
-
 <p align="center" style="display: flex; gap: 6px; justify-content: center; align-items: center; height: 200px;">
   <img style="object-fit: contain;" width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=sami-07&theme=dracula&hide_border=true" alt="GitHub Streak" />
-
 </p>
-
-### 🏆 GitHub Trophies
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Sami-07&theme=dracula&no-frame=true&column=7)
-
+  
 </div>
 
 ## 🤝 Connect with Me
